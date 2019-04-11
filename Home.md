@@ -1,11 +1,18 @@
 <img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/combined.jpg">
 
-<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/mock_up_v1.png" alt = "Mock up image of the product" /></center>
+# Welcome to our Frequently Asked Questions page!
+
+You'll find a list of questions on the right hand side of the page that should cover everything you need to know.
+
+However, if you want to contact us find us on Twitter or message us through Github.
 
 
-Check out our wiki for frequently asked questions!
 
-<p>
-  <img src = "http://2.bp.blogspot.com/-SIJ6uWihBRM/URthWxqirXI/AAAAAAAAGPQ/95wCuOHBfZs/s1600/Logo+Twitter.jpg" width="75" title ="Twitter Link" href = "https://twitter.com/InterviewArmour">
-  </p>
-Find us on Twitter!
+<a href = "https://twitter.com/InterviewArmour"><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/twitter_logo_bird_transparent_png.png" alt = "Social Media nonsense" width = "25" height = "25" /></a> InterviewArmour
+
+
+<p></p>
+<p></p>
+
+
+&copy; Team 3: ENG5220 Real Time Embedded Programming University of Glasgow 
