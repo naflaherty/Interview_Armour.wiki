@@ -1,0 +1,1 @@
+ Heart rates vary for each person depending on age, weight and general health.
