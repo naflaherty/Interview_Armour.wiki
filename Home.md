@@ -1,9 +1,5 @@
-# <img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/combined.jpg">
-alt="interview_armour_tag_line">
-  <img src="https://github.com/naflaherty/Interview_Armour/blob/Website-Development/logo_v2.jpg" width="150" alt="interview_armour_logo">
-</p>
+# <img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/combined.jpg", alt="interview_armour_tag_line">
 
-For times when you're under pressure, use Interview Armour as your relaxation tool! 
 
 With up to 10 vibrating sensors that can be tuned to your body's unique stress reactions, Interview Armour is sure to keep you cool, calm and collected when you need it most! Interview Armour is worn discretely under your clothes to allow it to it detects that you're becoming stressed, it will then activate a number of relaxing, vibrating sensors.
 
