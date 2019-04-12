@@ -4,7 +4,7 @@ Interview Armour functions by measuring the heart rate of the user and then base
 
 A variable voltage regulator, the LM317T, was used and the resistance values, R1 and R2, were chosen in order to create a stable 3V rail since the DC motors used are rated at 3V. The equation determining the resistance values is given below.
 
-_V = 1.25(1 + R2/R1)_
+_V_{LM} = 1.25(1 + R2/R1)_
 
 The capacitors, C1 and C2, were chosen as 100nF is the standard decoupling capacitors in order to reduce noise from a power supply. 
 
