@@ -10,7 +10,7 @@ The capacitors, C1 and C2, were chosen as 100nF is the standard decoupling capac
 
 The bipolar switching transistor, the BC546, was chosen in order to allow current to flow through the motors and power them from the external battery when a voltage from a GPIO pin is provided. If no voltage is provided from a GPIO pin then no current is allowed to flow and as such the motors stay turned off. Each bank of motors has a separate BC546 and is controlled by a separate GPIO pin allowing the banks to be turned on independently.
 
-The Omron switch is used as an interrupt to turn on the the light sensor, the TSL2561, as well as the two LEDs. 
+The Omron switch is used as an interrupt to turn on the the light sensor, the TSL2561, as well as the two LEDs. The TSL2561 will be discussed in more detail in a different section.
 
 A PCB was created in order to house the electronics with reduced noise when compared to simply using a breadboard. The PCB schematics as well as a picture of the physical PCB is provided below.
 
