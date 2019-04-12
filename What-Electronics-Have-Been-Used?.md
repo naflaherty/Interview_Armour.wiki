@@ -16,4 +16,6 @@ A PCB was created in order to house the electronics with reduced noise when comp
 
 ![](https://github.com/naflaherty/Interview_Armour/blob/master/PCB_3.1.png) 
 
+![](https://github.com/naflaherty/Interview_Armour/blob/master/PCB_Picture.jpg)
+
      
