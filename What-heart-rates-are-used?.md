@@ -1,1 +1,1 @@
- Heart rates vary for each person depending on age, weight and general health.
+ Heart rates vary for each person depending on age, weight and general health. However, assuming that 
