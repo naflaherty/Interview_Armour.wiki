@@ -1,4 +1,5 @@
-<img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle"
+<img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
+
 # How does Interview Armour work?
 
 Interview Armour painlessly and covertly monitoring the wearer's heart rate using pulse oximetry. 
