@@ -1,4 +1,4 @@
-
+<img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
 
 The final version of the code used for Interview Armour can be seen in the flowchart below:
 
