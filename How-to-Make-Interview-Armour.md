@@ -4,7 +4,8 @@
 <img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
 
 # How to Make Interview Armour
-https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/mock_up_v1.pn
+
+<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/finished.jpg" alt = "finished" width="400" align="middle"/></center>
 
 ## Parts List
 
@@ -127,7 +128,8 @@ _**You will need to make 4 of these**_
 
 **_Oh SNAP!_**
 
-BOOMER-RANG
+<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/buckle (2).gif" alt = "elastic" width="200" /></center>
+
 
 ## Choosing Your Design
 
@@ -139,5 +141,5 @@ BOOMER-RANG
 
 **YOU NOW HAVE INTERVIEW ARMOUR**
 
-<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/finished.jpg" alt = "finished" width="200" /></center>
+<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/finished.jpg" alt = "finished" width="400" align="middle"/></center>
 
