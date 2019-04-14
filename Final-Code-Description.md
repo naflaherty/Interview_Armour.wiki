@@ -1,5 +1,7 @@
 <img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
 
+#Final Code Description
+
 The final version of the code used for Interview Armour can be seen in the flowchart below:
 
 <img src = "https://github.com/naflaherty/Interview_Armour/blob/master/Code_flowchart.jpg" alt = "program flowchart" align = "center">
