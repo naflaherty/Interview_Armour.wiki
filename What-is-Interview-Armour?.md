@@ -1,3 +1,7 @@
+<img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
+
+# What is Interview Armour?
+
 Interview Armour is an innovative new product that allows you to remain calm in even the most stressful of circumstances. This is achieved by mounting motors in a backpack which turn on when your heart rate rises to provide a soothing massage. 
 In modern life, stressful situations are commonplace but are often associated with important tasks.
 
