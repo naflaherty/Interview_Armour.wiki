@@ -24,4 +24,24 @@ A PCB was created in order to house the electronics with reduced noise when comp
 
 ![](https://github.com/naflaherty/Interview_Armour/blob/master/PCB_Picture.jpg)
 
-     
+Here is a list of the electronics used for this project:
+
+1 x Raspberry Pi 3
+1 x TSL2561
+1 x Red LED
+1 x IR LED
+1 x 9V Battery
+10 x 3V DC Disk Motors
+1 x LM317T Voltage Regulator
+3 x BC546 Bipolar Switching Transistors
+1 x Omron Switch
+2 x 100nF Capacitors
+And Resistors of the following values in Ohms:
+1 x 10
+1 x 100
+1 x 160
+1 x 240
+4 x 1k
+4 x 10k
+
+       
