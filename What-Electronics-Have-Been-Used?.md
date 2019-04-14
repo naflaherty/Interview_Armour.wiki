@@ -30,18 +30,18 @@ Here is a list of the electronics used for this project:
 1 x TSL2561 <br/>
 1 x Red LED <br/>
 1 x IR LED <br/>
-1 x 9V Battery
-10 x 3V DC Disk Motors
-1 x LM317T Voltage Regulator
-3 x BC546 Bipolar Switching Transistors
-1 x Omron Switch
-2 x 100nF Capacitors
-And Resistors of the following values in Ohms:
-1 x 10
-1 x 100
-1 x 160
-1 x 240
-4 x 1k
-4 x 10k
+1 x 9V Battery <br/>
+10 x 3V DC Disk Motors <br/>
+1 x LM317T Voltage Regulator <br/>
+3 x BC546 Bipolar Switching Transistors <br/>
+1 x Omron Switch <br/>
+2 x 100nF Capacitors <br/>
+And Resistors of the following values in Ohms: <br/>
+1 x 10 <br/>
+1 x 100 <br/>
+1 x 160 <br/>
+1 x 240 <br/>
+4 x 1k <br/>
+4 x 10k <br/>
 
        
