@@ -24,6 +24,10 @@ Interview Armour is here to solve your problems and **protect YOU** against stre
 ### Be like Dave and wear Interview Armour:
 <td><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/user story.JPG" alt = "user story" width ="1000"/>
 
+<br>
+
+<center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/IA.gif" alt = "IA" width="250" /></center>
+
 
 
 
