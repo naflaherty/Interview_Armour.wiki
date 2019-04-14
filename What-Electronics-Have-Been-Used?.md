@@ -20,6 +20,7 @@ And Resistors of the following values in Ohms: <br/>
 1 x 240 <br/>
 4 x 1k <br/>
 4 x 10k <br/>
+
 Interview Armour functions by measuring the heart rate of the user and then based on the value of the heart rate decides whether to turn on the motors in the backpack. The motors are grouped into three banks. Since the Raspberry Pi can only supply 60mA of current an additional analogue circuit is required in order to power the motors from an external battery as well as turn on each bank of motors individually. The circuit diagram can be seen below with capacitance values given in Farads and resistance values given in Ohms.     
 
 ![](https://github.com/naflaherty/Interview_Armour/blob/master/Circuit%20Diagram_3.1.png)
