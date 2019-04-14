@@ -1,4 +1,6 @@
-What is pulse oximetry?
+<img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/combined.jpg">
+
+# What is pulse oximetry?
 
 Pulse oximetry is a non-invasive way of monitoring a person's oxygen level in their blood. 
 
