@@ -26,10 +26,10 @@ A PCB was created in order to house the electronics with reduced noise when comp
 
 Here is a list of the electronics used for this project:
 
-1 x Raspberry Pi 3
-1 x TSL2561
-1 x Red LED
-1 x IR LED
+1 x Raspberry Pi 3 <br/>
+1 x TSL2561 <br/>
+1 x Red LED <br/>
+1 x IR LED <br/>
 1 x 9V Battery
 10 x 3V DC Disk Motors
 1 x LM317T Voltage Regulator
