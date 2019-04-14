@@ -29,7 +29,7 @@ To further our audience reach, we tweet about popular events/hashtags such as Th
 
 <center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/tweet3.JPG" alt = "tweet3" width="500" align="middle"/></center>
 
-With very few followers, our social media engagement has managed to reach over **3000** people as of 14/04/19!
+With very few followers, our social media engagement has managed to reach over **3000** people as of 14/04/19! We even managed to get retweeted and likes from unknown users.
 
 
 
