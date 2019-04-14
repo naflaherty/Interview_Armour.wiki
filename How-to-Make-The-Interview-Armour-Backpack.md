@@ -3,7 +3,7 @@
 
 <img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
 
-# How to Make Interview Armour
+# How to Make The Interview Armour Backpack
 
 <center><img src = "https://raw.githubusercontent.com/naflaherty/Interview_Armour/master/construction/images/finished.jpg" alt = "finished" width="400" align="middle"/></center>
 
