@@ -1,7 +1,25 @@
 <img src = "https://github.com/naflaherty/Interview_Armour/blob/master/combined.jpg" alt = "combined logo" align="middle">
 
 # What Electronics Have Been Used?
+Here is a list of the electronics used for this project:
 
+1 x Raspberry Pi 3 <br/>
+1 x TSL2561 <br/>
+1 x Red LED <br/>
+1 x IR LED <br/>
+1 x 9V Battery <br/>
+10 x 3V DC Disk Motors <br/>
+1 x LM317T Voltage Regulator <br/>
+3 x BC546 Bipolar Switching Transistors <br/>
+1 x Omron Switch <br/>
+2 x 100nF Capacitors <br/>
+And Resistors of the following values in Ohms: <br/>
+1 x 10 <br/>
+1 x 100 <br/>
+1 x 160 <br/>
+1 x 240 <br/>
+4 x 1k <br/>
+4 x 10k <br/>
 Interview Armour functions by measuring the heart rate of the user and then based on the value of the heart rate decides whether to turn on the motors in the backpack. The motors are grouped into three banks. Since the Raspberry Pi can only supply 60mA of current an additional analogue circuit is required in order to power the motors from an external battery as well as turn on each bank of motors individually. The circuit diagram can be seen below with capacitance values given in Farads and resistance values given in Ohms.     
 
 ![](https://github.com/naflaherty/Interview_Armour/blob/master/Circuit%20Diagram_3.1.png)
@@ -24,24 +42,6 @@ A PCB was created in order to house the electronics with reduced noise when comp
 
 ![](https://github.com/naflaherty/Interview_Armour/blob/master/PCB_Picture.jpg)
 
-Here is a list of the electronics used for this project:
 
-1 x Raspberry Pi 3 <br/>
-1 x TSL2561 <br/>
-1 x Red LED <br/>
-1 x IR LED <br/>
-1 x 9V Battery <br/>
-10 x 3V DC Disk Motors <br/>
-1 x LM317T Voltage Regulator <br/>
-3 x BC546 Bipolar Switching Transistors <br/>
-1 x Omron Switch <br/>
-2 x 100nF Capacitors <br/>
-And Resistors of the following values in Ohms: <br/>
-1 x 10 <br/>
-1 x 100 <br/>
-1 x 160 <br/>
-1 x 240 <br/>
-4 x 1k <br/>
-4 x 10k <br/>
 
        
